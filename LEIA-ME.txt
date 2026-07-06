@@ -1,0 +1,34 @@
+MODELO CASAMENTO ANIMADO — VÍDEO + MÚSICA + LINKS
+
+Arquivos:
+- index.html
+- convite.mp4
+- musica.mp3
+- LEIA-ME.txt
+
+O que foi corrigido:
+- o vídeo não fica mais cortado
+- a exibição ficou mais larga
+- foram adicionados os botões:
+  * Confirmar presença
+  * Ver localização
+  * PIX
+
+Como usar no GitHub:
+1. Crie um repositório novo.
+2. Envie os arquivos soltos no repositório.
+3. Vá em Settings > Pages.
+4. Em Source, escolha Deploy from a branch.
+5. Escolha a branch main e a pasta root.
+6. Salve e aguarde o link ficar ativo.
+
+Como trocar os links:
+Abra o arquivo index.html e procure:
+TROQUE OS LINKS ABAIXO PELOS LINKS REAIS
+
+Troque os href dos 3 botões.
+No botão PIX, substitua o href "#" pelo link real.
+
+Se quiser trocar os arquivos:
+- troque o vídeo e mantenha o nome: convite.mp4
+- troque a música e mantenha o nome: musica.mp3
